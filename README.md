@@ -1,6 +1,6 @@
-# Recipe book
+# How do you cook?
 
-The web page of Recipe book, an iPhone app for your handwritten recipes: help, privacy policy and thank-yous.
+The web page of “How do you cook?”, an iPhone app for your handwritten recipes: help, privacy policy and thank-yous.
 
 https://sarmaadithya.github.io/recipe-book/
 
